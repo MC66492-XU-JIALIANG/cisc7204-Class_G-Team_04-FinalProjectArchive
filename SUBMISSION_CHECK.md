@@ -10,7 +10,7 @@
 | Code manual | `CODE_MANUAL.md` | Complete |
 | Visual material supporting interpretation | `outputs/figures/F1-F6`, `outputs/report.html`; supplied report files preserved separately | Complete |
 | One extracted project folder containing all necessary components | This project root | Complete |
-| Public GitHub URL containing the team project | Publish this completed folder through a team member's public repository | Pending external publication |
+| Public GitHub URL containing the team project | https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_G-Team_04-FinalProjectArchive | Complete |
 
 ## Content checks
 
@@ -37,4 +37,4 @@ python -m pytest -q
 
 Then open `Team_04_Project_Final.ipynb` and run all cells from top to bottom for a full raw-data reproduction.
 
-The local package is complete and repository-ready. The GitHub URL itself is not a local file and must be added after the folder is published publicly.
+The public project repository is available at https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_G-Team_04-FinalProjectArchive.
