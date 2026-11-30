@@ -1,12 +1,17 @@
-field,type,unit,description,source_or_derivation,used_in
-month,string,YYYY-MM,Calendar month key; one row per month.,DSEC tables; canonical key,"panel; T1-T4; F1-F6"
-"year, month_num",integer,"year; 1-12",Convenience fields for grouping and plotting.,Derived from month,"F2; F6"
-period,category,-,"Baseline 2019 / Disruption 2020-22 / Recovery 2023-26",Derived from month,"T1; T2; T3; F2; F5"
-visitors_total,integer,arrivals,Published total visitor arrivals for the month.,DSEC visitor arrivals (statistic 402),"T1; F1; F2; F4; F6"
-visitors_overnight,integer,arrivals,Overnight visitors in the month.,DSEC visitor arrivals (statistic 402),"T1; F4; F5"
-visitors_same_day,integer,arrivals,Same-day visitors in the month.,DSEC visitor arrivals (statistic 402),"T1; F4"
-overnight_share,float,%,visitors_overnight / visitors_total x 100,Derived,F4
-"mainland, hong_kong, taiwan, other_markets",integer,arrivals,"Source-market counts; the Individual Visit Scheme is inside Mainland and is not a separate market",DSEC visitor arrivals (statistic 402),"T2; F3"
-occupancy_rate,float,%,Published total hotel occupancy rate for the month,DSEC hotel occupancy (statistic 403),"T1; F1; F2; F5"
-recovery_index,float,index (2019 = 100),Month value / same calendar month of 2019 x 100,Derived,"T4; F6"
-"source_flag, definition_note",string,-,"Source page, retrieval date and any definition note for the month",Audit log,"DATASET.md; CODE_MANUAL.md"
+field,type,unit,description,source_or_derivation
+month,string,YYYY-MM,Canonical calendar-month key,DSEC workbook filename
+overnight_visitors,integer,arrivals,Monthly overnight visitor arrivals,DSEC visitor arrivals
+same_day_visitors,integer,arrivals,Monthly same-day visitor arrivals,DSEC visitor arrivals
+total_visitors,integer,arrivals,Published monthly total visitor arrivals,DSEC visitor arrivals
+type_reconciliation_difference,integer,arrivals,Total minus overnight and same-day arrivals,Derived validation
+occupancy_rate,float,proportion 0-1,Published overall monthly hotel occupancy rate,DSEC hotel occupancy
+date,date,YYYY-MM-DD,First day of the calendar month,Derived from month
+year,integer,year,Calendar year,Derived from month
+month_of_year,integer,1-12,Calendar month number,Derived from month
+period,category,-,Baseline 2019 / Disruption 2020-2022 / Recovery 2023+,Derived from month
+profile_period,category,-,Profile grouping used for calendar-month comparisons,Derived from month
+overnight_share,float,proportion 0-1,Overnight visitors divided by total visitors,Derived
+total_visitors_ma3,float,arrivals,Labelled three-month moving average of total visitors,Derived
+visitor_yoy_pct,float,percent,Year-on-year change in total visitors,Derived
+occupancy_yoy_pp,float,percentage points,Year-on-year change in hotel occupancy,Derived
+recovery_index_2019,float,index 2019 same month=100,Value divided by the same calendar month in 2019 times 100,Derived

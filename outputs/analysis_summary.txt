@@ -1,0 +1,7 @@
+Corrected analysis summary
+==========================
+Integrated coverage: 2019-01 to 2026-09 (93 months)
+Peak monthly arrivals: 4,478,073 in 2026-08
+Mean hotel occupancy: 68.6%
+Overnight visitors vs occupancy: Pearson r=0.960, Spearman rho=0.942, n=93
+Interpretation: association only; no causal inference.

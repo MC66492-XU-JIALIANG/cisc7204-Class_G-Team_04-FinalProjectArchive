@@ -1,0 +1,9 @@
+﻿period,visitor_measure,n,pearson_r,spearman_rho,interpretation
+Overall,Overnight visitors,93,0.9598118628490374,0.9420844528217477,Association only; no causal inference
+Overall,Total visitors sensitivity,93,0.9429063757279459,0.9564607584085728,Association only; no causal inference
+Baseline 2019,Overnight visitors,12,0.6638701272646587,0.6549922478963537,Association only; no causal inference
+Baseline 2019,Total visitors sensitivity,12,0.6804627145306935,0.6094580274543612,Association only; no causal inference
+Disruption 2020-2022,Overnight visitors,36,0.8055995182669801,0.856885456885457,Association only; no causal inference
+Disruption 2020-2022,Total visitors sensitivity,36,0.7617822326301572,0.8249678249678251,Association only; no causal inference
+Recovery 2023+,Overnight visitors,45,0.8490925882317706,0.7778876082654462,Association only; no causal inference
+Recovery 2023+,Total visitors sensitivity,45,0.9235505626575827,0.9101930730627539,Association only; no causal inference

@@ -1,0 +1,4 @@
+﻿dataset,start_month,end_month,observations,missing_months,key_validation
+Visitor arrivals,2019-01,2026-09,93,None,Passed
+Hotel occupancy,2019-01,2026-09,93,None,Passed
+Integrated monthly,2019-01,2026-09,93,None,One-to-one merge passed

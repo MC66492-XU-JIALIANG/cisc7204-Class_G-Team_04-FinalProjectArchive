@@ -1,118 +1,45 @@
-# Archive manifest — CISC7204 Class G, Team 04
+# Archive Manifest
 
-**Archive:** `cisc7204-Class_G-Team_04-FinalProjectArchive.zip`  
-**Built:** 2026-11-27  
-**Files:** 23 in the original frozen inventory (excluding this manifest and `checksums.sha256`); the supplementary `independent_reproduction/` directory is additional  
-**Total size:** 9.4 MB (9,833,534 bytes)  
-**GitHub repository:** `TODO — paste the public repository URL here`
+This archive contains one top-level folder named `cisc7204-Class_G-Team_04-FinalProjectArchive`.
 
----
+## Core files
 
-## 1. Folder summary
+| Path | Description |
+|---|---|
+| `README.md` | Installation, testing, scope, and output guide |
+| `CODE_MANUAL.md` | Actual pipeline architecture and reproduction procedure |
+| `SUBMISSION_CHECK.md` | Requirement-to-file checklist |
+| `FIX_LOG.md` | Problems identified in the previous archive and their repairs |
+| `Team_04_Project_Final.ipynb` | Final executed notebook with Cairo F1-F6 review |
+| `requirements.txt` | Complete Python dependencies |
+| `checksums.sha256` | SHA-256 hashes for every packaged file except itself |
 
-| Folder | Files | Size | Contents |
-|---|---:|---:|---|
-| `(root)` | 5 | 2.7 MB | manuals, checklist, requirements, notebook |
-| `data` | 3 | 12.4 KB | dataset note, field dictionary, 93-month coverage manifest |
-| `outputs` | 4 | 1.2 KB | four reviewed result tables |
-| `figures` | 7 | 2.3 MB | six analytical figures and the figure index |
-| `verification` | 2 | 5.5 KB | 12-check harness and the 15 headline values |
-| `report` | 2 | 4.3 MB | final report, PDF and editable DOCX |
-| **total** | **23** | **9.4 MB** | |
+## Data
 
-## 2. Files
+- `data/raw/hotel/`: 93 monthly workbooks.
+- `data/raw/visitor/`: 93 monthly workbooks.
+- `data/raw/spending/`: 29 quarterly workbooks.
+- `data/processed/monthly_integrated.csv`: 93-row complete analytical panel.
+- `data/data_dictionary.csv`: exact integrated-panel schema.
+- `data/DATASET.md`: provenance, units, integration, and limitations.
 
-Repository checksums were refreshed on 30 November 2026 after Git text normalization; they verify repository file consistency, not authenticity or analytical correctness. SHA-256 values are abbreviated to 16 hex characters here; the full 64-character digests are in `checksums.sha256`.
+## Code and verification
 
-### `(root)`
+- `src/`: seven source modules used by the notebook.
+- `tests/test_transformations.py`: six transformation tests.
+- `verification/verify_package.py`: fast completeness and consistency checker.
+- `verification/execute_notebook.py`: sequential execution checker for all notebook code cells.
 
-| File | Bytes | SHA-256 (first 16) |
-|---|---:|---|
-| `CODE_MANUAL.md` | 14,209 | `b4fac25cd14d926c` |
-| `README.md` | 14,977 | `8c6833560aa6d842` |
-| `SUBMISSION_CHECK.md` | 5,335 | `3e14e2f4c27393c7` |
-| `Team_04_Project_Final.ipynb` | 2,829,684 | `0565ab24ef92fe39` |
-| `requirements.txt` | 388 | `8fbb2a03954ef9c7` |
+## Results
 
-### `data`
+- `outputs/`: cleaned CSV files and the complete monthly panel.
+- `outputs/tables/`: T1-T4 in the exact filenames used by the notebook.
+- `outputs/figures/`: F1-F6 high-resolution PNG files.
+- `outputs/report.html`: self-contained interactive visualization report.
+- `report/`: supplied team report PDF and DOCX, preserved unchanged because report editing is outside this correction.
 
-| File | Bytes | SHA-256 (first 16) |
-|---|---:|---|
-| `data/DATASET.md` | 10,412 | `772b11d6073f82f5` |
-| `data/data_dictionary.csv` | 1,432 | `0d5973a1a20563b7` |
-| `data/processed/panel_months.csv` | 750 | `d4a6f4a32ac3a74c` |
+## Preserved presentation exports
 
-### `outputs`
-
-| File | Bytes | SHA-256 (first 16) |
-|---|---:|---|
-| `outputs/tables/T1_period_summary.csv` | 242 | `0a07e021572317c8` |
-| `outputs/tables/T2_source_market_shares.csv` | 448 | `17354fadfce3a177` |
-| `outputs/tables/T3_correlations.csv` | 149 | `40781203bc0044bb` |
-| `outputs/tables/T4_recovery_index.csv` | 393 | `299350626e8f7b14` |
-
-### `figures`
-
-| File | Bytes | SHA-256 (first 16) |
-|---|---:|---|
-| `figures/F1.png` | 560,164 | `7b2edd18cf02ed2e` |
-| `figures/F2.png` | 113,032 | `56fa92cd580fa2d8` |
-| `figures/F3.png` | 309,346 | `4e69e27716984563` |
-| `figures/F4.png` | 546,325 | `63ce7dbeb3a1c00b` |
-| `figures/F5.png` | 410,933 | `cb7ad4f1512412ae` |
-| `figures/F6.png` | 445,087 | `fc03da1f0c73d692` |
-| `figures/FIGURES.md` | 2,306 | `02bb09bf106ab859` |
-
-### `verification`
-
-| File | Bytes | SHA-256 (first 16) |
-|---|---:|---|
-| `verification/key_results.csv` | 617 | `08f7d2bbdb9bcc6b` |
-| `verification/verify_outputs.py` | 4,962 | `bcf600681ae6db56` |
-
-### `report`
-
-| File | Bytes | SHA-256 (first 16) |
-|---|---:|---|
-| `report/cisc7204-Class_G-Team_04-FinalReport.docx` | 2,917,941 | `a8e91105ded48701` |
-| `report/cisc7204-Class_G-Team_04-FinalReport.pdf` | 1,642,679 | `4b1ac4bdc4cd4f8d` |
-
-## 3. Verifying the checksums
-
-From the folder root:
-
-```bash
-# macOS / Linux
-sha256sum -c checksums.sha256
-```
-
-```powershell
-# Windows PowerShell
-Get-Content checksums.sha256 | ForEach-Object {
-    $hash, $path = $_ -split "  ", 2
-    if ((Get-FileHash -Algorithm SHA256 -LiteralPath $path).Hash -ne $hash.ToUpper()) {
-        Write-Host "MISMATCH: $path"
-    }
-}
-```
-
-## 4. Build provenance
-
-| Item | Source | Change |
-|---|---|---|
-| `Team_04_Project_Final.ipynb` | the team's executed notebook, 47 cells | 9 markdown cells inserted (run status, Cairo framework, six five-question blocks, six-figure summary); all code cells and stored outputs unchanged |
-| `figures/F1–F6.png`, `outputs/tables/T1–T4.csv`, `data/processed/panel_months.csv`, `verification/*` | the reviewed frozen kit | copied byte-for-byte |
-| `report/*.pdf`, `report/*.docx` | the final report | copied byte-for-byte |
-| `README.md`, `CODE_MANUAL.md`, `SUBMISSION_CHECK.md`, `ARCHIVE_MANIFEST.md`, `data/DATASET.md`, `data/data_dictionary.csv`, `figures/FIGURES.md`, `requirements.txt` | written for this archive | new |
-
-The notebook edit was verified to be insert-only: every original cell is present and unchanged, in order.
-
-## 5. What the archive does not contain
-
-| Missing | Why | How to restore |
-|---|---|---|
-| `data/raw/` (186 monthly DSEC workbooks + 29 quarterly spending files) | public but bulky; not the team's work product | `data/DATASET.md` §5 |
-| `src/` (the `run_pipeline()` module) | not part of the frozen kit | `CODE_MANUAL.md` §4 defines the contract; §10 states the gap |
-| `outputs/report.html` (interactive report) | generated by the pipeline, not frozen in the kit | produced by stage 05 of the pipeline |
-
-*Manifest generated on 2026-11-27 from the packaged files themselves; sizes and digests are computed, not transcribed.*
+- `Team_04_Complete_Project_Report_2019-2026.html`: previously delivered standalone visualization page.
+- `figures/`: previously reviewed presentation figures and their index.
+- The canonical reproducible pipeline outputs remain under `outputs/`.
