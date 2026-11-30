@@ -1,0 +1,5 @@
+period,n,mean_arrivals_m,mean_occupancy_pct,arrivals_vs_2019_pct,occupancy_vs_2019_pct
+Baseline 2019,12,3.28,90.8,100.0,100.0
+Disruption 2020-22,36,0.54,38.7,16.5,42.6
+Recovery 2023-26,45,3.01,86.6,91.8,95.4
+All months,93,2.09,68.6,63.7,75.6

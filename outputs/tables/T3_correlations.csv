@@ -1,0 +1,5 @@
+period,n,pearson,spearman
+All 93 months,93,0.96,0.942
+Baseline 2019,12,0.664,0.655
+Disruption 2020-22,36,0.806,0.857
+Recovery 2023-26,45,0.849,0.778

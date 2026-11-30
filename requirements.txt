@@ -1,0 +1,8 @@
+# Verification-only dependencies.
+# The harness needs Pillow for the figure-width check; without it the width is
+# skipped and the remaining 11 checks still run.
+pillow>=10.0
+
+# The full analysis pipeline is not shipped with this archive. Rebuilding the
+# panel from the raw DSEC workbooks additionally requires:
+#   pandas>=2.2  numpy>=1.26  matplotlib>=3.8  plotly>=5.20  openpyxl>=3.1

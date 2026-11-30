@@ -1,0 +1,6 @@
+market,recovery_share_pct,disruption_share_pct,note
+Mainland China,71.2,about 87.6,Includes the Individual Visit Scheme; not a separate market.
+Hong Kong,20.0,not reported separately,Second-largest recovery market.
+Taiwan,2.4,not reported separately,Third-largest recovery market.
+Other markets,6.4,not reported separately,Derived as 100% minus the three named markets.
+Total,100.0,100.0,Shares use total arrivals in the period as the denominator.

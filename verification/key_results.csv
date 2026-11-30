@@ -1,0 +1,16 @@
+key,value,tolerance,unit
+months,93,0,count
+cumulative_arrivals_m,194.1,0.01,million
+mean_occupancy_pct,68.6,0.1,percent
+pearson_all,0.96,0.001,unitless
+spearman_all,0.942,0.001,unitless
+mainland_recovery_share_pct,71.2,0.1,percent
+hong_kong_recovery_share_pct,20.0,0.1,percent
+taiwan_recovery_share_pct,2.4,0.1,percent
+mean_arrivals_2019_m,3.28,0.01,million
+mean_arrivals_disruption_m,0.54,0.01,million
+mean_arrivals_recovery_m,3.01,0.01,million
+mean_occupancy_2019_pct,90.8,0.1,percent
+mean_occupancy_disruption_pct,38.7,0.1,percent
+mean_occupancy_recovery_pct,86.6,0.1,percent
+aug_2026_recovery_index,124,0.1,index

@@ -1,0 +1,12 @@
+field,type,unit,description,source_or_derivation,used_in
+month,string,YYYY-MM,Calendar month key; one row per month.,DSEC tables; canonical key,"panel; T1-T4; F1-F6"
+"year, month_num",integer,"year; 1-12",Convenience fields for grouping and plotting.,Derived from month,"F2; F6"
+period,category,-,"Baseline 2019 / Disruption 2020-22 / Recovery 2023-26",Derived from month,"T1; T2; T3; F2; F5"
+visitors_total,integer,arrivals,Published total visitor arrivals for the month.,DSEC visitor arrivals (statistic 402),"T1; F1; F2; F4; F6"
+visitors_overnight,integer,arrivals,Overnight visitors in the month.,DSEC visitor arrivals (statistic 402),"T1; F4; F5"
+visitors_same_day,integer,arrivals,Same-day visitors in the month.,DSEC visitor arrivals (statistic 402),"T1; F4"
+overnight_share,float,%,visitors_overnight / visitors_total x 100,Derived,F4
+"mainland, hong_kong, taiwan, other_markets",integer,arrivals,"Source-market counts; the Individual Visit Scheme is inside Mainland and is not a separate market",DSEC visitor arrivals (statistic 402),"T2; F3"
+occupancy_rate,float,%,Published total hotel occupancy rate for the month,DSEC hotel occupancy (statistic 403),"T1; F1; F2; F5"
+recovery_index,float,index (2019 = 100),Month value / same calendar month of 2019 x 100,Derived,"T4; F6"
+"source_flag, definition_note",string,-,"Source page, retrieval date and any definition note for the month",Audit log,"DATASET.md; CODE_MANUAL.md"
