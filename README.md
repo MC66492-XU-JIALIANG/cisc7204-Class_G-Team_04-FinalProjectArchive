@@ -64,6 +64,14 @@ Public GitHub repository: https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_
 2. How did source-market and overnight/same-day composition change across the three analytical periods?
 3. How strongly are monthly overnight visitor arrivals associated with hotel occupancy overall and within each period?
 
+## Key findings
+
+The period summary (`outputs/tables/T2_period_descriptive_statistics.csv`) reports mean monthly arrivals of approximately 3.28 million in 2019 (12 months), 0.54 million in 2020–2022 (36 months), and 3.01 million in January 2023–September 2026 (45 months). Mean hotel occupancy was 90.8%, 38.7%, and 86.6% in these periods, respectively. The correlation table (`outputs/tables/T4_correlation_by_period.csv`) reports an overall Pearson correlation of approximately 0.960 between overnight visitor arrivals and hotel occupancy across 93 months. This is an association, not evidence of causation. The periods differ in length, and the final period includes only January–September 2026.
+
+## Data source and use
+
+The monthly visitor and hotel data are published by the Macao Statistics and Census Service (DSEC): [visitor statistics](https://www.dsec.gov.mo/en-US/Statistic?id=402) and [hotel statistics](https://www.dsec.gov.mo/en-US/Statistic?id=403). See [data/DATASET.md](data/DATASET.md) for coverage, fields, retrieval date, and processing notes. DSEC states in its [statistical publication guide](https://www.dsec.gov.mo/File/GuideToMacaoStatisticalPublication.aspx?lang=en-US) that statistical data may be reproduced when the source is quoted. Readers should preserve source attribution and check any terms specific to the material they reuse.
+
 ## Data and scope
 
 - Common analytical coverage: 2019-01 to 2026-09, 93 continuous months.
