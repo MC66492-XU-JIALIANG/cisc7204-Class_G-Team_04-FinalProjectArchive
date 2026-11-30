@@ -22,7 +22,7 @@
 
 ## 2. Files
 
-SHA-256 values are abbreviated to 16 hex characters here; the full 64-character digests are in `checksums.sha256`.
+Repository checksums were refreshed on 30 November 2026 after Git text normalization; they verify repository file consistency, not authenticity or analytical correctness. SHA-256 values are abbreviated to 16 hex characters here; the full 64-character digests are in `checksums.sha256`.
 
 ### `(root)`
 
@@ -31,7 +31,7 @@ SHA-256 values are abbreviated to 16 hex characters here; the full 64-character 
 | `CODE_MANUAL.md` | 14,209 | `b4fac25cd14d926c` |
 | `README.md` | 14,658 | `e9f0c3482cba196e` |
 | `SUBMISSION_CHECK.md` | 5,335 | `3e14e2f4c27393c7` |
-| `Team_04_Project_Final.ipynb` | 2,832,155 | `415247e400d4c9de` |
+| `Team_04_Project_Final.ipynb` | 2,829,684 | `0565ab24ef92fe39` |
 | `requirements.txt` | 388 | `8fbb2a03954ef9c7` |
 
 ### `data`
@@ -40,16 +40,16 @@ SHA-256 values are abbreviated to 16 hex characters here; the full 64-character 
 |---|---:|---|
 | `data/DATASET.md` | 10,412 | `772b11d6073f82f5` |
 | `data/data_dictionary.csv` | 1,432 | `0d5973a1a20563b7` |
-| `data/processed/panel_months.csv` | 844 | `0744fe5fa03c496d` |
+| `data/processed/panel_months.csv` | 750 | `d4a6f4a32ac3a74c` |
 
 ### `outputs`
 
 | File | Bytes | SHA-256 (first 16) |
 |---|---:|---|
-| `outputs/tables/T1_period_summary.csv` | 247 | `6e89cf27a238683d` |
-| `outputs/tables/T2_source_market_shares.csv` | 454 | `b038c9d1e1788697` |
-| `outputs/tables/T3_correlations.csv` | 154 | `a71213be98dba0c5` |
-| `outputs/tables/T4_recovery_index.csv` | 402 | `1e34bd6028d0facf` |
+| `outputs/tables/T1_period_summary.csv` | 242 | `0a07e021572317c8` |
+| `outputs/tables/T2_source_market_shares.csv` | 448 | `17354fadfce3a177` |
+| `outputs/tables/T3_correlations.csv` | 149 | `40781203bc0044bb` |
+| `outputs/tables/T4_recovery_index.csv` | 393 | `299350626e8f7b14` |
 
 ### `figures`
 
@@ -67,7 +67,7 @@ SHA-256 values are abbreviated to 16 hex characters here; the full 64-character 
 
 | File | Bytes | SHA-256 (first 16) |
 |---|---:|---|
-| `verification/key_results.csv` | 633 | `44224250e69787ce` |
+| `verification/key_results.csv` | 617 | `08f7d2bbdb9bcc6b` |
 | `verification/verify_outputs.py` | 4,962 | `bcf600681ae6db56` |
 
 ### `report`
