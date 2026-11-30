@@ -2,7 +2,7 @@
 
 **Archive:** `cisc7204-Class_G-Team_04-FinalProjectArchive.zip`  
 **Built:** 2026-11-27  
-**Files:** 23 (excluding this manifest and `checksums.sha256`)  
+**Files:** 23 in the original frozen inventory (excluding this manifest and `checksums.sha256`); the supplementary `independent_reproduction/` directory is additional  
 **Total size:** 9.4 MB (9,833,534 bytes)  
 **GitHub repository:** `TODO — paste the public repository URL here`
 
@@ -29,7 +29,7 @@ Repository checksums were refreshed on 30 November 2026 after Git text normaliza
 | File | Bytes | SHA-256 (first 16) |
 |---|---:|---|
 | `CODE_MANUAL.md` | 14,209 | `b4fac25cd14d926c` |
-| `README.md` | 14,658 | `e9f0c3482cba196e` |
+| `README.md` | 14,977 | `8c6833560aa6d842` |
 | `SUBMISSION_CHECK.md` | 5,335 | `3e14e2f4c27393c7` |
 | `Team_04_Project_Final.ipynb` | 2,829,684 | `0565ab24ef92fe39` |
 | `requirements.txt` | 388 | `8fbb2a03954ef9c7` |

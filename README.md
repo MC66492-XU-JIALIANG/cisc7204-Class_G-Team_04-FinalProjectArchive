@@ -1,3 +1,5 @@
+**Supplementary, reproducible analysis:** [Monthly visitor arrivals and overall hotel occupancy](independent_reproduction/README.md) includes a public-data snapshot, runnable code, two charts and installation instructions. It is a newly written independent analysis and does not replace the missing original pipeline.
+
 > **Reproducibility status (30 November 2026):** This is a frozen archive. The raw DSEC workbooks, the `src/pipeline.py` module and the five `src/` scripts described below are not included. The notebook cannot be rerun end-to-end from this repository. The verification script checks shipped files and stored values; it does not independently recompute results or validate them against source data. The team needs to supply the missing code and source data before full reproduction is possible. See [data/DATASET.md](data/DATASET.md) for source details.
 
 # CISC7204 Class G · Team 04 — Final Project Archive
