@@ -29,7 +29,7 @@ SHA-256 values are abbreviated to 16 hex characters here; the full 64-character 
 | File | Bytes | SHA-256 (first 16) |
 |---|---:|---|
 | `CODE_MANUAL.md` | 14,209 | `b4fac25cd14d926c` |
-| `README.md` | 14,094 | `7fd24d07d85998bf` |
+| `README.md` | 14,658 | `e9f0c3482cba196e` |
 | `SUBMISSION_CHECK.md` | 5,335 | `3e14e2f4c27393c7` |
 | `Team_04_Project_Final.ipynb` | 2,832,155 | `415247e400d4c9de` |
 | `requirements.txt` | 388 | `8fbb2a03954ef9c7` |

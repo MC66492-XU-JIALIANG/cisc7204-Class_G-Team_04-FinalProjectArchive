@@ -1,10 +1,12 @@
+> **Reproducibility status (30 November 2026):** This is a frozen archive. The raw DSEC workbooks, the `src/pipeline.py` module and the five `src/` scripts described below are not included. The notebook cannot be rerun end-to-end from this repository. The verification script checks shipped files and stored values; it does not independently recompute results or validate them against source data. The team needs to supply the missing code and source data before full reproduction is possible. See [data/DATASET.md](data/DATASET.md) for source details.
+
 # CISC7204 Class G · Team 04 — Final Project Archive
 
 **Project:** Analyzing Visitor Arrivals and Hotel Performance in Macao: Interactive Visualization of Public Data  
 **Course:** CISC7204 Data Science and Data Visualization · Academic Year 2026-27, Semester 1  
 **Class and team:** Class G · Team 04  
 **Archive file:** `cisc7204-Class_G-Team_04-FinalProjectArchive.zip`  
-**GitHub repository:** `TODO — paste the public repository URL here before submitting` (see §9)
+**GitHub repository:** <https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_G-Team_04-FinalProjectArchive>
 
 **Team:** Ke Guanyu (MC664433) · Chen Weilin (MC664421) · Lin Yuqin (MC664982) · Ren Xuzhi (MC663557) · Gu Yujie (MC664973) · Xu Jialiang (MC664925)
 
